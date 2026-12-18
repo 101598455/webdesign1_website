@@ -1,0 +1,288 @@
+/* reset css */
+*
+
+{
+	margin: 0;
+	padding: 0;
+  box-sizing: border-box;
+} 
+
+body {
+  background-color: #FFFFF4;
+  font-family: "montserrat", sans-serif;
+  margin-right: 40px;
+  font-weight: normal;
+  font-size: 24px; 
+  color: #000; 
+  
+}
+
+h1{
+  font-size: 40px; 
+  font-weight: normal;
+  margin-top: 120px;
+}
+
+
+header img{
+ 
+  width: 300px;
+  height: 300px;
+}
+h2{
+  font-size: 24px; 
+  font-weight: normal;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+h3{
+  font-size: 40px ;
+  font-weight: normal;
+  margin-bottom: 8px;
+  margin-top: 100px;
+}
+
+h4{
+  font-size: 12px ;
+  font-weight: normal;
+  margin-bottom: 8px;
+  
+  margin-top: 100px;
+  
+  
+}
+
+p{
+
+   display: flex;
+  line-height: 1.2;
+  margin-left: 50px;
+  margin-top: 50px;
+
+}
+
+footer image{
+ 
+  width: 0px;
+  height: 30px;
+}
+
+a:link{
+  color: #000;
+  text-decoration: none;
+}
+
+a:visited{
+  color: #000;
+}
+
+a:hover{
+  color: #D54F4F;
+  text-decoration: underline;
+}
+
+a:active{
+  color: #FFFFF4;
+}
+
+
+.container{
+  background-color: #FFFFF4;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  
+  display: flex;
+  flex-wrap: wrap;
+
+  margin-top: 10px;
+}
+
+  box{ 
+      padding: 10px;
+    background-color: #FFFF;
+    border: 2px solid #B6B6B6;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 80px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-self: center;
+
+  }
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+justify-self: center;}
+
+nav ul{
+  list-style-type: none;
+  display: flex;
+  justify-content: right;
+
+  padding: 10px;
+
+  
+}
+
+nav a:link, nav a:visited{
+  color: #000;
+  text-decoration: none;
+  background-color: FFFFF4;
+  padding: 5px 10px 5px 10px;
+  margin-right: 10px;
+  border-radius: 5px;
+  display: block;
+}
+
+nav a:hover, nav a:active{
+  /* color: #ff0; */
+  background-color: #D54F4F;
+  color: #FFFFF4;
+}
+
+
+nav{
+  background-color: #FFFFF4;
+  flex: 1 0 100%;
+}
+
+
+
+main{
+  background-color:#FFFFF4;
+  flex: 1 1 70%; /* 800px */
+  padding-left: 10px;
+  padding-right: 10px;
+  
+}
+
+main h1{
+  color: black;
+}
+
+
+
+
+main ul{
+  margin-left: 30px;
+}
+
+.portfolio{
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+
+}
+
+.portfolio p{
+  text-align: center;
+}
+
+
+  
+  .form-row {
+    display: flex;
+    gap: 10px; 
+    max-width: 600px;
+  }
+
+  .form-row input {
+    flex: 3; 
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 1px;
+  }
+
+  
+  @media (max-width: 100%) {
+    .form-row {
+      flex-direction: column;
+    }
+  }
+
+
+box2{
+  background-color: #005aa5;
+  flex: 1 0 100%;
+  height: 600px;
+justify-content: center;
+  background-image: url(branding.svg);}
+  
+
+
+footer{
+  background-color: #FFFFF4;
+  flex: 1 0 100%;
+  padding-top: 10px;
+  padding-right: 10px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+}
+
+/* css for tablet screens 800px or smaller */
+@media screen and (max-width: 800px) {
+
+  body{
+    background-color: #FFFFF4;
+  }
+
+  header{
+   height: 100px;
+   background-image: url(../images/header_image_md.jpg);
+  }
+
+  nav a:link, nav a:visited{
+   padding: 10px 20px 10px 20px;
+   margin-right: 20px;
+  
+  }
+
+  main{
+    flex: 1 1 60%;
+  }
+
+  aside{
+    flex: 1 1 40%;
+  }
+  
+}
+
+/* css for mobile screens 600px or smaller */
+@media screen and (max-width: 600px) {
+  body{
+    background-color: #FFFFF4;
+  }
+
+  header{
+    height: 50px;
+    background-image: url(../images/header_image_sm.jpg);
+  }
+
+  .container{
+    flex-direction: column;
+  }
+
+  nav ul{
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  nav a:link, nav a:visited{
+ 
+  padding: 20px 30px 20px 30px;
+  margin-bottom: 10px;
+  text-align: center;
+  
+  }
+  
+
+  footer{
+    flex-shrink: 0;
+   
+  }
+}
